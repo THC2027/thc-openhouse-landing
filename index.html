@@ -96,6 +96,7 @@
   /* ---------- 3. Video ---------- */
   .video-phone { width: 350px; margin: 56px auto 0; }
   .video-phone .screen { padding-top: 0; cursor: pointer; }
+  .video-phone video { width: 100%; display: block; background: #000; }
   .play-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 88px; height: 88px; border-radius: 50%; background: var(--red); display: flex; align-items: center; justify-content: center; box-shadow: 0 14px 34px rgba(193,39,71,.5); z-index: 3; }
   .play-btn::after { content: ""; width: 0; height: 0; border-left: 30px solid #fff; border-top: 19px solid transparent; border-bottom: 19px solid transparent; margin-left: 8px; }
   .duration-chip { position: absolute; right: 16px; bottom: 16px; background: rgba(0,0,0,.72); color: #fff; font-size: 13px; font-weight: 700; padding: 5px 12px; border-radius: 999px; z-index: 3; }
@@ -269,9 +270,9 @@
     <div class="phone video-phone">
       <div class="screen">
         <div class="notch"></div>
-        <img src="assets/video_poster.jpg" alt="Open House / CRM 宣传片">
-        <div class="play-btn"></div>
-        <div class="duration-chip">58 秒</div>
+        <video id="ohFilm" src="assets/openhouse-film.mp4" poster="assets/video_poster.jpg" preload="metadata" playsinline controls></video>
+        <div class="play-btn" id="ohPlayBtn"></div>
+        <div class="duration-chip" id="ohChip">58 秒</div>
       </div>
     </div>
   </div>
@@ -559,5 +560,22 @@
   </div>
 </footer>
 
+<script>
+  (function () {
+    var v = document.getElementById('ohFilm'),
+        b = document.getElementById('ohPlayBtn'),
+        c = document.getElementById('ohChip');
+    if (!v || !b || !c) return;
+    function sync() {
+      var hide = !v.paused && !v.ended;
+      b.style.display = hide ? 'none' : 'flex';
+      c.style.display = hide ? 'none' : 'block';
+    }
+    b.addEventListener('click', function () { v.play(); });
+    v.addEventListener('play', sync);
+    v.addEventListener('pause', sync);
+    v.addEventListener('ended', sync);
+  })();
+</script>
 </body>
 </html>
