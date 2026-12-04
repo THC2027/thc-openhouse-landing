@@ -152,6 +152,8 @@
   .follow-ico.red { background: #FBE9ED; color: var(--red); }
   .follow-item h3 { font-size: 20px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
   .follow-item p { font-size: 17px; color: var(--muted); line-height: 1.7; }
+  .split-follow { align-items: flex-start; }
+  .split-follow .follow-list { margin-top: 0; }
 
   /* ---------- 7. Report ---------- */
   .points-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 52px; }
@@ -412,7 +414,7 @@
     <p class="sub">AI 知道先跟谁，也知道该说什么。</p>
   </div>
   <div class="wrap">
-    <div class="split" style="margin-top:56px">
+    <div class="split split-follow" style="margin-top:56px">
       <div class="text">
         <div class="follow-list">
           <div class="follow-item">
@@ -438,7 +440,7 @@
             <img src="assets/26-ai-followup-draft.png" alt="AI 起草跟进话术">
           </div>
         </div>
-        <p class="phone-cap"><b>待办与 AI 起草</b><br>到期提醒，消息帮你写</p>
+        <p class="phone-cap"><b>AI 起草跟进话术</b><br>选一条，改一改就能发</p>
       </div>
     </div>
   </div>
