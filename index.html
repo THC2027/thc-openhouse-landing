@@ -66,7 +66,10 @@
   .header-cta { background: var(--navy); color: #fff; font-size: 15px; font-weight: 700; padding: 12px 26px; border-radius: 999px; text-decoration: none; white-space: nowrap; }
 
   /* ---------- 1. Hero ---------- */
-  .hero { background: linear-gradient(160deg, #232B47 0%, var(--navy) 45%, var(--navy-blue) 100%); color: #fff; padding: 96px 0 0; border-radius: 0 0 56px 56px; overflow: hidden; }
+  .hero { background: linear-gradient(100deg, rgba(24,31,58,.94) 25%, rgba(24,31,58,.82) 58%, rgba(24,31,58,.66) 100%), url('assets/hero_agent_door.jpg') center/cover no-repeat; color: #fff; padding: 88px 0 104px; border-radius: 0 0 56px 56px; overflow: hidden; }
+  .hero-grid { display: flex; gap: 72px; align-items: center; }
+  .hero-copy { flex: 1; text-align: left; }
+  .hero-copy .btn-row { justify-content: flex-start; }
   .hero h1 { color: #fff; }
   .hero .sub { color: #C6D2EC; }
   .trust-line { margin-top: 30px; font-size: 15px; color: #8FA3CC; letter-spacing: 1px; }
@@ -213,19 +216,18 @@
 
 <!-- 1. Hero -->
 <section class="hero">
-  <div class="wrap center">
-    <div class="eyebrow light">The House Club App · 全新 Open House 功能</div>
-    <h1>Open House 来的人<br>一个不漏<br><span class="grab">全抓住<svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 13 C 80 5, 215 20, 296 8" fill="none" stroke="#FF5A5F" stroke-width="7" stroke-linecap="round"/></svg></span></h1>
-    <p class="sub">签到、记录、跟进、报告，全自动</p>
-    <div class="btn-row">
-      <a class="btn btn-white" href="#">免费试用</a>
-    </div>
-    <div class="trust-line">中英双语签到页&nbsp;&nbsp;·&nbsp;&nbsp;数据可导入导出&nbsp;&nbsp;·&nbsp;&nbsp;微信、电话、短信一键触达</div>
-  </div>
   <div class="wrap">
-    <div class="hero-visual">
-      <div class="hero-photo"><img src="assets/hero_agent_door.jpg" alt="经纪人在 Open House 门口迎接看房客户"></div>
-      <div class="phone" style="width:300px">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow light">The House Club App · 全新 Open House 功能</div>
+        <h1>Open House 来的人<br>一个不漏<br><span class="grab">全抓住<svg viewBox="0 0 300 20" preserveAspectRatio="none"><path d="M4 13 C 80 5, 215 20, 296 8" fill="none" stroke="#FF5A5F" stroke-width="7" stroke-linecap="round"/></svg></span></h1>
+        <p class="sub">签到、记录、跟进、报告，全自动</p>
+        <div class="btn-row">
+          <a class="btn btn-white" href="#">免费试用</a>
+        </div>
+        <div class="trust-line">中英双语签到页&nbsp;&nbsp;·&nbsp;&nbsp;数据可导入导出&nbsp;&nbsp;·&nbsp;&nbsp;微信、电话、短信一键触达</div>
+      </div>
+      <div class="phone" style="width:320px">
         <div class="screen">
           <div class="notch"></div>
           <img src="assets/14-openhouse-sample-visitors.png" alt="签到访客列表，★优先角标">
