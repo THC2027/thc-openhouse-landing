@@ -88,6 +88,7 @@
 
   /* ---------- 2. Pain ---------- */
   .cards-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 56px; }
+  .cards-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 56px; text-align: left; }
   .pain-card { background: #fff; border-radius: 28px; padding: 40px 34px; box-shadow: 0 10px 34px rgba(45,54,87,.08); border: 1px solid #EDF0F7; }
   .pain-num { width: 52px; height: 52px; border-radius: 50%; background: #FBE9ED; color: var(--red); font-size: 24px; font-weight: 800; display: flex; align-items: center; justify-content: center; margin-bottom: 22px; }
   .pain-card h3 { font-size: 24px; font-weight: 800; color: var(--navy); margin-bottom: 12px; }
@@ -152,8 +153,6 @@
   .follow-ico.red { background: #FBE9ED; color: var(--red); }
   .follow-item h3 { font-size: 20px; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
   .follow-item p { font-size: 17px; color: var(--muted); line-height: 1.7; }
-  .split-follow { align-items: flex-start; }
-  .split-follow .follow-list { margin-top: 0; }
 
   /* ---------- 7. Report ---------- */
   .points-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-top: 52px; }
@@ -414,9 +413,7 @@
     <p class="sub">AI 知道先跟谁，也知道该说什么。</p>
   </div>
   <div class="wrap">
-    <div class="split split-follow" style="margin-top:56px">
-      <div class="text">
-        <div class="follow-list">
+    <div class="cards-2">
           <div class="follow-item">
             <div class="follow-ico red">✨</div>
             <div>
@@ -432,18 +429,27 @@
             </div>
           </div>
         </div>
-      </div>
-      <div class="visual">
-        <div class="phone" style="width:320px">
-          <div class="screen">
-            <div class="notch"></div>
-            <img src="assets/26-ai-followup-draft.png" alt="AI 起草跟进话术">
+        <div class="phones-2">
+          <div>
+            <div class="phone" style="width:300px">
+              <div class="screen">
+                <div class="notch"></div>
+                <img src="assets/26-ai-followup-draft.png" alt="AI 起草跟进话术">
+              </div>
+            </div>
+            <p class="phone-cap"><b>AI 起草跟进话术</b><br>选一条，改一改就能发</p>
+          </div>
+          <div>
+            <div class="phone" style="width:300px">
+              <div class="screen">
+                <div class="notch"></div>
+                <img src="assets/27-ai-todo-result.png" alt="AI 整理待办与档案">
+              </div>
+            </div>
+            <p class="phone-cap"><b>AI 整理待办</b><br>档案、标签、待办，一次整理好</p>
           </div>
         </div>
-        <p class="phone-cap"><b>AI 起草跟进话术</b><br>选一条，改一改就能发</p>
       </div>
-    </div>
-  </div>
 </section>
 
 <!-- 7. 卖家报告 -->
