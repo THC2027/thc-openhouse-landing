@@ -236,6 +236,8 @@
     .pain-card h3, .step-card h3 { margin-bottom: 8px; }
     .tag-card, .trust-card, .point-card { padding: 24px 20px; border-radius: 20px; }
     .split { flex-direction: column; gap: 28px; margin-top: 40px; }
+    .split-text-first .text { order: 1; } /* 2026-12-07 Ryan：手机上「签到没问到的，说 20 秒补上」这节，手机图要在文字下方 */
+    .split-text-first .visual { order: 2; }
     .split h3 { font-size: 24px; margin-bottom: 12px; }
     .split .visual { margin: 0 auto; }
     .quote-box { font-size: 17px; padding: 20px 22px; margin: 22px 0; }
@@ -461,7 +463,7 @@
       </div>
     </div>
 
-    <div class="split">
+    <div class="split split-text-first">
       <div class="visual">
         <div class="phone" style="width:300px">
           <div class="screen">
