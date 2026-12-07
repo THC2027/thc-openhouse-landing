@@ -193,45 +193,78 @@
   footer p { color: var(--muted); font-size: 15px; margin-top: 26px; }
 
   /* ---------- Responsive (mobile) ---------- */
+  /* 2026-12-07 手机版瘦身：字号/按钮/logo 全部收一档，手机 mockup 收窄，
+     节间距收紧，目标是整页更短、更 sleek；桌面端不受影响。 */
   @media (max-width: 900px) {
     html, body { overflow-x: hidden; }
     img, svg { max-width: 100%; }
+    body { font-size: 15px; }
     .wrap { padding: 0 20px; }
-    .section { padding: 64px 0; }
-    h1 { font-size: 38px; line-height: 1.3; }
-    .grab { font-size: 62px; }
-    .grab svg { bottom: -10px; height: 12px; }
-    h2 { font-size: 29px; }
-    .sub { font-size: 17px; }
-    .header-in { padding: 0 16px; height: 64px; gap: 12px; }
-    .brand { gap: 8px; }
-    .brand img { width: 34px; height: 34px; }
-    .brand .name { font-size: 15px; letter-spacing: 0; }
-    .brand .tag { font-size: 11px; padding: 2px 8px; }
+    .section { padding: 46px 0; }
+    h1 { font-size: 30px; line-height: 1.25; }
+    .grab { font-size: 48px; }
+    .grab svg { bottom: -8px; height: 10px; }
+    h2 { font-size: 24px; line-height: 1.25; }
+    .sub { font-size: 15px; margin-top: 16px; }
+    .eyebrow { font-size: 11px; margin-bottom: 14px; letter-spacing: 2px; }
+    .pain-card p, .step-card p, .tag-card p, .follow-item p, .point-card p, .trust-card p, .split p, .mapping-line, .note-small { font-size: 15px; }
+    .pain-card h3, .step-card h3, .tag-card h3 { font-size: 20px; }
+    .follow-item h3, .point-card h3, .trust-card h3 { font-size: 18px; }
+    .header-in { padding: 0 16px; height: 56px; gap: 12px; }
+    .brand { gap: 7px; }
+    .brand img { width: 26px; height: 26px; }
+    .brand .name { font-size: 13px; letter-spacing: 0; }
+    .brand .tag { display: none; } /* 2026-12-07 Ryan 选 A：手机上藏掉标签，桌面保留 */
     nav { display: none; }
-    .header-cta { font-size: 13px; padding: 9px 16px; margin-left: auto; }
-    .hero { padding: 52px 0 64px; border-radius: 0 0 32px 32px; }
-    .hero-grid { flex-direction: column; gap: 44px; }
+    .header-cta { font-size: 12px; padding: 8px 14px; margin-left: auto; }
+    .hero { padding: 40px 0 48px; border-radius: 0 0 24px 24px; }
+    .hero-grid { flex-direction: column; gap: 32px; }
     .hero-copy { text-align: center; }
     .hero-copy .btn-row { justify-content: center; }
     .hero .phone { margin: 0 auto; }
-    .trust-line { font-size: 13px; line-height: 2; }
+    .trust-line { font-size: 12px; line-height: 1.8; margin-top: 20px; }
+    .btn-row { margin-top: 28px; }
+    .btn { padding: 13px 26px; font-size: 15px; }
     .cards-3, .cards-2, .points-4, .tags-4, .trust-4 { grid-template-columns: 1fr; }
-    .steps-3, .steps-4 { grid-template-columns: 1fr; gap: 14px; }
+    .cards-3, .cards-2, .tags-4, .points-4, .trust-4, .steps-3, .steps-4, .phones-2, .phones-3, .phones-4, .video-phone, .wide-banner, .flow-diagram { margin-top: 36px; }
+    .steps-3, .steps-4 { grid-template-columns: 1fr; gap: 12px; }
     .step-arrow { transform: rotate(90deg); padding: 2px 0; }
-    .split { flex-direction: column; gap: 40px; margin-top: 56px; }
-    .split h3 { font-size: 28px; }
+    .step-card, .pain-card { padding: 24px 20px; border-radius: 22px; }
+    .step-num { font-size: 32px; margin-bottom: 14px; }
+    .pain-num { width: 44px; height: 44px; font-size: 20px; margin-bottom: 16px; }
+    .pain-card h3, .step-card h3 { margin-bottom: 8px; }
+    .tag-card, .trust-card, .point-card { padding: 24px 20px; border-radius: 20px; }
+    .split { flex-direction: column; gap: 28px; margin-top: 40px; }
+    .split h3 { font-size: 24px; margin-bottom: 12px; }
     .split .visual { margin: 0 auto; }
-    .phones-2, .phones-3, .phones-4 { flex-direction: column; align-items: center; gap: 36px; }
-    .phone { width: min(320px, 88vw) !important; }
-    .data-strip { padding: 36px 22px 30px; border-radius: 24px; margin-top: 56px; }
-    .data-grid { grid-template-columns: repeat(3, 1fr); gap: 22px 10px; }
-    .data-grid .num { font-size: 30px; }
+    .quote-box { font-size: 17px; padding: 20px 22px; margin: 22px 0; }
+    .phones-2, .phones-3, .phones-4 { flex-direction: column; align-items: center; gap: 24px; }
+    .phone { width: min(264px, 76vw) !important; border-radius: 40px; }
+    .phone .screen { border-radius: 32px; padding-top: 32px; }
+    .phone .notch { width: 76px; height: 22px; top: 10px; }
+    .phone-cap { font-size: 13px; margin-top: 12px; }
+    .video-phone { width: 280px; }
+    .video-phone .screen { padding-top: 0; }
+    .play-btn { width: 64px; height: 64px; }
+    .play-btn::after { border-left: 22px solid #fff; border-top: 14px solid transparent; border-bottom: 14px solid transparent; margin-left: 6px; }
+    .video-cap { margin-top: 16px; }
+    .wide-banner img { height: 220px; }
+    .data-strip { padding: 28px 18px 24px; border-radius: 24px; margin-top: 40px; }
+    .data-strip .label { font-size: 17px; margin-bottom: 20px; }
+    .data-grid { grid-template-columns: repeat(3, 1fr); gap: 18px 10px; }
+    .data-grid .num { font-size: 26px; }
+    .data-grid .lbl { font-size: 13px; }
+    .follow-list { gap: 16px; margin-top: 28px; }
+    .follow-item { padding: 22px; border-radius: 20px; gap: 16px; }
+    .follow-ico { width: 44px; height: 44px; font-size: 20px; border-radius: 14px; }
     .flow-inputs { flex-wrap: wrap; }
-    .flow-chip { white-space: normal; font-size: 15px; padding: 12px 20px; text-align: center; }
-    .final-cta { padding: 72px 0 84px; border-radius: 32px 32px 0 0; }
-    .btn { padding: 16px 32px; }
-    .step-card, .pain-card { padding: 30px 24px; }
+    .flow-chip { white-space: normal; font-size: 14px; padding: 10px 16px; text-align: center; }
+    .flow-target { padding: 28px 22px; }
+    .flow-target .t { font-size: 20px; }
+    .final-cta { padding: 56px 0 64px; border-radius: 24px 24px 0 0; }
+    footer { padding: 48px 0 40px; }
+    footer img { width: 180px; }
+    footer p { margin-top: 18px; }
   }
 </style>
 </head>
